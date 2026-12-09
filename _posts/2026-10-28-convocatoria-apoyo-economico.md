@@ -30,6 +30,6 @@ Contribución para gastos de cursos, capacitaciones, asistencia a congresos, vi�
 
 **Postulaciones:** Enviar formulario a convocatorias@apargentina.org.ar
 
-Formulario y más info en [reglamento y formularios](/assets/docs/Reglamento-y-formularios-Apoyo-Economico.png)
+Formulario y más info en [reglamento y formularios](/assets/docs/Reglamento-y-formularios-Apoyo-Economico-2026.pdf)
 
 ![Afiche convocatoria](/assets/img/noticias/apoyo-2026-economico.png)
